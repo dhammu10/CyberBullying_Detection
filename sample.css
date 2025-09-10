@@ -1,0 +1,7 @@
+.container{
+    background-image:url("{{ url_for('static', filename='sea.jpg') }}");
+    padding-left: 0%;
+    padding-right: 0px;
+    margin-right: 0px;
+    margin-left: 0%;
+ }
