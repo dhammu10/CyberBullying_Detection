@@ -14,7 +14,7 @@ body, html {
   z-index: 2;
   text-align: left;
   padding-left: 100px;
-  padding-top: 250px;
+  padding-top: 200px;
   max-width: 600px;
 }
 
@@ -65,4 +65,11 @@ footer {
   margin-top: 30px;
   font-size: 0.9rem;
   color: #ff4fd8;
+}
+.logo {
+  width: 50px;
+  height: auto;
+  /* margin: 20px auto; */
+  display: block;
+  background: transparent; /* ensures no fill */
 }

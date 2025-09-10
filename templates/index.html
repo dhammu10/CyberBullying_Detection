@@ -5,9 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cyberbullying Detection</title>
   <link rel="stylesheet" href="{{ url_for('static', filename='body.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='navbar.css') }}">
 </head>
 <body>
+  {% include "navbar.html" %}
   {% include "body.html" %}
-  {% include "demo.html" %}
+  
 </body>
 </html>
