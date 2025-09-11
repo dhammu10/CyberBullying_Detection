@@ -1,7 +1,78 @@
-.container{
-    background-image:url("{{ url_for('static', filename='sea.jpg') }}");
-    padding-left: 0%;
-    padding-right: 0px;
-    margin-right: 0px;
-    margin-left: 0%;
- }
+/* Reset */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  /* background: linear-gradient(135deg, #0d001a 0%, #1a001a 50%, #33001a 100%); */
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  color: white;
+}
+
+
+
+/* Container aligned left */
+.container {
+  position: relative;
+  z-index: 2;
+  text-align: left;
+  padding-left: 100px;
+  padding-top: 150px;
+  max-width: 600px;
+}
+
+/* Heading */
+h1 {
+  font-size: 4rem;
+  letter-spacing: 10px;
+  font-weight: 400;
+  margin: 0;
+  color: #ffffff;
+}
+
+/* Subtitle aligned with H1 */
+.subtitle {
+  font-size: 1rem;
+  margin-top: 15px;
+  margin-bottom: 40px;
+  color: #cccccc;
+  letter-spacing: 2px;
+}
+
+/* Buttons aligned with H1 */
+.button-container {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  gap: 20px 60px;
+  margin-bottom: 40px;
+}
+
+.btn {
+  border: 1px solid #1c191b;
+  padding: 12px 20px;
+  color: #3e1f37;
+  text-decoration: none;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #0c060b;
+  color: rgb(244, 241, 241);
+}
+
+/* Footer aligned with H1 */
+footer {
+  margin-top: 30px;
+  font-size: 0.9rem;
+  color: #ff4fd8;
+}
+.logo {
+  width: 50px;
+  height: auto;
+  /* margin: 20px auto; */
+  display: block;
+  background: transparent; /* ensures no fill */
+}

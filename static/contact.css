@@ -1,0 +1,82 @@
+/* Contact Section Layout */
+* {
+  box-sizing: border-box;
+  /* background: linear-gradient(90deg, #e64829, #dd2476); */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background: linear-gradient(90deg, #e64829, #dd2476);
+  color: white;
+  /* min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; align from top */
+}
+
+.contact-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;   
+  min-height: 80vh;
+  padding: 20px;
+}
+
+/* Card Style */
+.contact-card {
+  background: rgba(4, 3, 3, 0.382);
+  padding: 50px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+  border: 1px solid rgba(7, 0, 0, 0.84);
+}
+
+.contact-card h2 {
+  margin-bottom: 20px;
+  color: #fffcfe;
+  font-size: 1.8rem;
+}
+
+/* Input fields */
+.form-group {
+  margin-bottom: 20px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px, 18px;
+  min-height: 50px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  margin: 0;
+  display: block;
+}
+
+textarea {
+  resize: none;
+  min-height: 120px;
+}
+
+.btn-submit {
+  background: #000000;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-submit:hover {
+  background: #e843c4;
+}

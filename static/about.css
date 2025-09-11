@@ -1,0 +1,56 @@
+/* About Section */
+.about-section {
+  padding: 80px 40px;
+  text-align: center;
+  color: #fff;
+}
+
+.about-title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #ff4fd8;
+}
+
+.about-intro {
+  max-width: 900px;
+  margin: 0 auto 60px;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #f1f1f1;
+}
+
+/* Card Row Layout */
+.card-row {
+  display: flex;
+  flex-wrap: wrap;         /* Makes it responsive */
+  gap: 30px;
+  justify-content: center; /* Center cards in row */
+}
+
+.about-card {
+  flex: 1 1 300px;          /* Each card min 300px, grow evenly */
+  max-width: 350px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  line-height: 1.6;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,0.2);
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card h2 {
+  color: #ff99e0;
+  margin-bottom: 15px;
+}
+
+.about-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+}
+
+.about-card ul {
+  padding-left: 20px;
+}

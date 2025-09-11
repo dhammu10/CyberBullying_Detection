@@ -1,11 +1,20 @@
 /* Navbar styles */
 .navbar {
+  position: fixed;       /* Keeps navbar stuck at the top */
+  top: 0;                /* Aligns to the top */
+  left: 0;               /* Aligns to the left */
+  width: 100%;           /* Full width */
+  height: 60px;  
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #1a73e8; /* nice blue */
-  padding: 10px 20px;
+  background: linear-gradient(90deg, #ff512f, #881c4d);
+  /* padding: 10px 20px; */
   color: white;
+  padding: 0 20px;
+  box-sizing: border-box;    /* Prevents padding from exceeding 100% width */
+  z-index: 1000;
+  overflow: hidden;    
 }
 
 .nav-left {
@@ -14,7 +23,7 @@
 }
 
 .nav-logo {
-  width: 40px;
+  width: 70px;
   height: auto;
   margin-right: 10px;
 }
